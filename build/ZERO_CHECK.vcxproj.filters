@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Girimallik Lingala\OneDrive\Documents\New folder (4)vs\AutomaticTransmissionControl\build\CMakeFiles\d0c2475e31b814e9cb6368dc61621aa2\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{FF7104CE-B709-3CFE-8C46-BF57EB7C3450}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

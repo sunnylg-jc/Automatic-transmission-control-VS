@@ -1,0 +1,3 @@
+C:/Users/Girimallik Lingala/OneDrive/Documents/New folder (4)vs/AutomaticTransmissionControl/build/CMakeFiles/AutomaticTransmissionControl.dir
+C:/Users/Girimallik Lingala/OneDrive/Documents/New folder (4)vs/AutomaticTransmissionControl/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Girimallik Lingala/OneDrive/Documents/New folder (4)vs/AutomaticTransmissionControl/build/CMakeFiles/ZERO_CHECK.dir

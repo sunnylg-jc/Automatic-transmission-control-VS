@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\Girimallik Lingala\OneDrive\Documents\New folder (4)vs\AutomaticTransmissionControl\src\Transmission.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Girimallik Lingala\OneDrive\Documents\New folder (4)vs\AutomaticTransmissionControl\src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Girimallik Lingala\OneDrive\Documents\New folder (4)vs\AutomaticTransmissionControl\src\states\DriveState.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Girimallik Lingala\OneDrive\Documents\New folder (4)vs\AutomaticTransmissionControl\src\states\DriveSubstates.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Girimallik Lingala\OneDrive\Documents\New folder (4)vs\AutomaticTransmissionControl\src\states\NeutralState.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Girimallik Lingala\OneDrive\Documents\New folder (4)vs\AutomaticTransmissionControl\src\states\ParkState.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Girimallik Lingala\OneDrive\Documents\New folder (4)vs\AutomaticTransmissionControl\src\states\ReverseState.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Girimallik Lingala\OneDrive\Documents\New folder (4)vs\AutomaticTransmissionControl\src\states\ShutdownState.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Girimallik Lingala\OneDrive\Documents\New folder (4)vs\AutomaticTransmissionControl\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{38869260-B35B-3506-8235-BD6B3910A646}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
